@@ -1,4 +1,4 @@
-# Privacy Policy – Etsy Shop Manager
+# Privacy Policy – Etsy Shop Manager 2026
 
 **Effective date: 2 December 2026**
 
